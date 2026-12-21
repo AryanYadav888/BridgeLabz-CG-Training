@@ -22,17 +22,10 @@ public class houseTraffic {
             bRate = 7000;
         }
 
-        if (pSeason) {
-            bRate = bRate + (bRate * 0.25);
-        }
+        if (pSeason) bRate = bRate + (bRate * 0.25);
+        if (weekend) bRate += 500;
+        if (breakfast) bRate += 350;
 
-        if (weekend) {
-            bRate += 500;
-        }
-
-        if (breakfast) {
-            bRate += 350;
-        }
 
         double total = bRate * night;
 
